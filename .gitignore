@@ -1,0 +1,12 @@
+﻿.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
